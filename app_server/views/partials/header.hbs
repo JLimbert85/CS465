@@ -9,25 +9,25 @@
     </div>
     <div id="navigation">
         <ul>
-            <li>
+            <li class="{{#ifEquals currentPath "/"}}selected{{/ifEquals}}">
                 <a href="/">Home</a>
             </li>
-            <li class="selected">
+            <li class="{{#ifEquals currentPath "/travel"}}selected{{/ifEquals}}">
                 <a href="/travel">Travel</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/rooms"}}selected{{/ifEquals}}">
                 <a href="/rooms">Rooms</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/meals"}}selected{{/ifEquals}}">
                 <a href="/meals">Meals</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/news"}}selected{{/ifEquals}}">
                 <a href="/news">News</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/about"}}selected{{/ifEquals}}">
                 <a href="/about">About</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/contact"}}selected{{/ifEquals}}">
                 <a href="/contact">Contact</a>
             </li>
         </ul>

@@ -1,25 +1,25 @@
 <div id="footer">
     <div>
         <ul class="navigation">
-            <li>
+            <li class="{{#ifEquals currentPath "/"}}active{{/ifEquals}}">
                 <a href="/">Home</a>
             </li>
-            <li class="active">
+            <li class="{{#ifEquals currentPath "/travel"}}active{{/ifEquals}}">
                 <a href="/travel">Travel</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/rooms"}}active{{/ifEquals}}">
                 <a href="/rooms">Rooms</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/meals"}}active{{/ifEquals}}">
                 <a href="/meals">Meals</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/news"}}active{{/ifEquals}}">
                 <a href="/news">News</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/about"}}active{{/ifEquals}}">
                 <a href="/about">About</a>
             </li>
-            <li>
+            <li class="{{#ifEquals currentPath "/contact"}}active{{/ifEquals}}">
                 <a href="/contact">Contact</a>
             </li>
         </ul>
