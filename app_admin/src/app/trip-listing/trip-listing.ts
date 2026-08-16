@@ -2,8 +2,9 @@ import { Component, inject, OnInit, signal } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { TripCard } from '../trip-card/trip-card';
 import { Trip } from '../models/trip';
-import { TripData } from '../services/trip-data';
+import { TripDataService } from '../services/trip-data';
 import { Router } from '@angular/router';
+import { Authentication } from '../services/authentication';
 
 @Component({
   selector: 'app-trip-listing',
@@ -14,8 +15,9 @@ import { Router } from '@angular/router';
 export class TripListing implements OnInit {
   trips = signal<Trip[]>([]);
   message: string = '';
-  private tripDataService = inject(TripData);
+  private tripDataService = inject(TripDataService);
   private router = inject(Router);
+  private authenticationService = inject(Authentication);
 
   ngOnInit(): void {
     this.getTrips();
@@ -40,5 +42,9 @@ export class TripListing implements OnInit {
         console.log('Error: ' + err);
       },
     });
+  }
+
+  public isLoggedIn() {
+    return this.authenticationService.isLoggedIn();
   }
 }

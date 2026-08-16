@@ -2,7 +2,7 @@ import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
-import { TripData } from '../services/trip-data';
+import { TripDataService } from '../services/trip-data';
 
 @Component({
   selector: 'app-add-trip',
@@ -15,7 +15,7 @@ export class AddTrip {
   submitted = false;
   private formBuilder = inject(FormBuilder);
   private router = inject(Router);
-  private tripDataService = inject(TripData);
+  private tripDataService = inject(TripDataService);
 
   constructor() {
     this.addForm = this.formBuilder.group({

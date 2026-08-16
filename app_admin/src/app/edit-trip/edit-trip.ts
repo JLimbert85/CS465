@@ -2,7 +2,7 @@ import { Component, inject, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { FormBuilder, FormGroup, Validators, ReactiveFormsModule } from '@angular/forms';
 import { Router } from '@angular/router';
-import { TripData } from '../services/trip-data';
+import { TripDataService } from '../services/trip-data';
 import { Trip } from '../models/trip';
 
 @Component({
@@ -18,7 +18,7 @@ export class EditTrip implements OnInit {
   message: string = '';
   private formBuilder = inject(FormBuilder);
   private router = inject(Router);
-  private tripDataService = inject(TripData);
+  private tripDataService = inject(TripDataService);
 
   ngOnInit(): void {
     // Retrieve the trip code from local storage
